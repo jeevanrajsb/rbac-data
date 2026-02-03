@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Aman", "phone": "9000000001", "credits": 100 },
+  { "id": 2, "name": "Riya", "phone": "9000000002", "credits": 80 },
+  { "id": 3, "name": "John", "phone": "9000000003", "credits": 60 },
+  { "id": 4, "name": "Sara", "phone": "9000000004", "credits": 40 },
+  { "id": 5, "name": "Alex", "phone": "9000000005", "credits": 20 },
+  { "id": 6, "name": "Neha", "phone": "9000000006", "credits": 10 }
+]
